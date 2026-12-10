@@ -9,7 +9,7 @@ generated floors of the mountain, fight goblins, wolves and stone spirits,
 gather potions, torches, climbing picks and summit charms, defeat the Mountain
 Warden, and plant your flag on the summit.
 
-Bounty: https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890
+Bounty: [Bounty page](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
 
 ## Play
 
